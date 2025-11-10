@@ -1,4 +1,4 @@
-# * 🎙️ The ContentOps Voice
+# 🎙️ The ContentOps Voice
 _Purpose, audience, and impact_
 
 * What is ContentOps and why it matters
